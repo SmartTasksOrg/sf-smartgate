@@ -84,7 +84,7 @@ Each test is one of the symptoms above, reproduced on an example action you can 
 ## 🔬  Proof
 
 ```
- ✓ pip install sf-smartgate     imports out of the box
+ ✓ imports out of the box
  ✓ fail-closed by construction  unknown / over-impact / rogue → DENY
  ✓ audit is tamper-evident      hash-chained; verify_file() recomputes it offline
  ✓ symptom tests pass           real scoring/gating on the exact failures above

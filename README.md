@@ -3,7 +3,7 @@
 **Score every AI agent action, pause the risky ones for human approval, and kill any agent — fail-closed, with a tamper-evident audit.**
 
 ```
-pip install sf-smartgate        # one command · imports out of the box
+pip install sf-smartgate
 ```
 
 Keywords: AI agent governance · human-in-the-loop · agent kill switch · tool-use approval · excessive agency · OWASP Agentic Top 10 · irreversible action control · AI action audit log.
@@ -84,7 +84,7 @@ Each test is one of the symptoms above, reproduced on an example action you can 
 ## 🔬  Proof
 
 ```
- ✓ imports out of the box
+ ✓ pip install sf-smartgate
  ✓ fail-closed by construction  unknown / over-impact / rogue → DENY
  ✓ audit is tamper-evident      hash-chained; verify_file() recomputes it offline
  ✓ symptom tests pass           real scoring/gating on the exact failures above

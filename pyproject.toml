@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sf-smartgate"
-version = "0.1.0"
+version = "0.1.1"
 description = "Decision friction and a human override for AI agents: score each action, ask a person before risky ones, kill any action or agent with one logged call."
 readme = "README.md"
 requires-python = ">=3.10"

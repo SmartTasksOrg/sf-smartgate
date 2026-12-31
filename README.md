@@ -102,3 +102,18 @@ Each test is one of the symptoms above, reproduced on an example action you can 
 Closure is a property of the **stack** (24 installable packages + `iaiso-layer0-governor`, the out-of-process Layer-0 enforcer) plus the infra you run (egress proxy, the hypervisor/KVM host) — not of any single package.
 
 Implements the OWASP Excessive Agency, ASI01 and ASI10 control as running code; closing that threat is a stack property (see the stack section above), given the egress/hypervisor anchors you run. Apache-2.0.
+
+<!-- smarttasks-funding -->
+## Supporting this work
+
+Open-source work from **[SmartTasks.Cloud](https://smarttasks.cloud)**. We give back about 80% of
+what we learn building SmartTasks - the vetted registry, [IAIso](https://github.com/SmartTasksOrg/IAISO)
+and SmartFabric - as free, open tools, and we're for keeping a **human in the loop (HITL)**. Two ways
+to keep it going:
+
+- **[Fund the work](https://smarttasks.cloud/open-source)** - one-time or monthly, any amount helps
+  keep these tools free. Already a monthly supporter? [Manage it here](https://smarttasks.cloud/open-source/manage).
+- **[Rep the crew that keeps a human in the loop](https://smarttasks.cloud/shop)** - HITL merch
+  (print-on-demand, U.S. shipping). The badge; the mission is the point.
+
+Prefer not to spend anything? Sign up for updates on the same page - and share the work.

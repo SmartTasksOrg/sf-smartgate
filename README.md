@@ -12,6 +12,24 @@ Keywords: AI agent governance · human-in-the-loop · agent kill switch · tool-
 
 ---
 
+<!-- smarttasks-stackmap -->
+## ðŸ§± Where this fits in the stack
+
+Position of **sf-smartgate** in the SmartTasks / IAIso dependency graph, derived from the repos' own manifests. Full map: [dependency & link matrix](https://github.com/SmartTasksOrg/IAISO/blob/main/IAIso/DEPENDENCY_MATRIX.md).
+
+**Supporting repos it depends on (upstream):** none declared â€” this repo stands alone at the base of its chain.
+
+**Dependent repos that build on it (downstream):** [IAISO](https://github.com/SmartTasksOrg/IAISO), [iaiso-layer0-governor](https://github.com/SmartTasksOrg/iaiso-layer0-governor)
+
+```mermaid
+flowchart TD
+  sf_smartgate([sf-smartgate]):::self
+  sf_smartgate --> IAISO([IAISO])
+  sf_smartgate --> iaiso_layer0_governor([iaiso-layer0-governor])
+  classDef self fill:#0b6,stroke:#073,color:#fff;
+```
+<!-- /smarttasks-stackmap -->
+
 ## 🔎 Symptoms you may be seeing
 
 - An AI agent **took an irreversible action** — a payment, a delete, an email — **before anyone could review it**.
